@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "treffas": {
+      "type": "http",
+      "url": "https://mcp.treffas.com/mcp"
+    }
+  }
+}
