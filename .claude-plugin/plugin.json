@@ -1,7 +1,7 @@
 {
   "name": "treffas",
   "displayName": "Treffas",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Manage Treffas clients, bookings, packages, posts, surveys, audience, invoices, calendar events, email tags, settings, integrations, and webhooks from a conversation.",
   "author": {
     "name": "Treffas",
@@ -11,10 +11,10 @@
   "repository": "https://github.com/XTreffas/treffas-plugins",
   "license": "ISC",
   "keywords": ["treffas", "coaching", "scheduling", "bookings", "clients"],
+  "categories": ["productivity"],
+  "tags": ["coaching", "scheduling", "bookings", "clients", "invoices"],
   "documentationUrl": "https://mcp.treffas.com/docs/mcp",
   "supportUrl": "https://treffas.com",
   "privacyPolicyUrl": "https://treffas.com/privacy-policy",
-  "network": {
-    "hosts": ["mcp.treffas.com"]
-  }
+  "termsOfServiceUrl": "https://treffas.com/terms-of-service"
 }
