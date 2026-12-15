@@ -1,8 +1,8 @@
 {
   "name": "treffas",
   "displayName": "Treffas",
-  "version": "1.0.0",
-  "description": "Manage Treffas clients, bookings, packages, posts, and webhooks from a conversation.",
+  "version": "1.5.0",
+  "description": "Manage Treffas clients, bookings, packages, posts, surveys, audience, invoices, calendar events, email tags, settings, integrations, and webhooks from a conversation.",
   "author": {
     "name": "Treffas",
     "url": "https://treffas.com"

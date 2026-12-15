@@ -23,6 +23,13 @@ Use the Treffas connector. Do not ask for an API token, client secret, or passwo
 - Bookings and appointments: `treffas-bookings`
 - Packages and offers: `treffas-offers`
 - Posts: `treffas-posts`
+- Surveys: `treffas-surveys`
+- Audience: `treffas-audience`
+- Invoices: `treffas-invoices`
+- Calendar events: `treffas-events`
+- Email tags: `treffas-email-tags`
+- Settings: `treffas-settings`
+- Integrations: `treffas-integrations`
 - Webhooks: `treffas-webhooks`
 
 Read the current record before an update. State the record and wait for an explicit yes before any `delete_*` tool.

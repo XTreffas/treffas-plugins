@@ -1,6 +1,6 @@
 ---
 name: treffas-bookings
-description: List, create, update, or cancel Treffas bookings and appointments. Use when the user mentions a session, appointment, schedule, calendar, or booking a client into a package.
+description: List, create, update, or cancel Treffas bookings and appointments. Use when the user mentions a session, appointment, or booking a client into a package. For classic calendar events that are not package bookings, use treffas-events.
 ---
 
 # Treffas bookings

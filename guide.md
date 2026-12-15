@@ -27,3 +27,31 @@ Submit the MCP server as an MCP connector and this folder as a plugin bundle. An
 6. On Data handling, say the plugin reads and writes Treffas account data through `mcp.treffas.com` only, stores nothing itself, and is not for people under 18.
 
 Do not put API tokens, OAuth client secrets, or reviewer passwords in this folder.
+
+## Phases
+
+Ship Ask Treff areas onto MCP and this plugin in this order. Each phase needs a public `/api/v1/{org}/...` route, MCP tools, then a skill here and under `chatgpt/skills/`.
+
+| Phase | Area | Status |
+| --- | --- | --- |
+| 1 | Surveys | Done |
+| 2 | Audience | Done |
+| 3 | Invoices | Done |
+| 4 | Calendar events | Done |
+| 5 | Email tags | Done |
+| 6 | Settings | Done |
+| 7 | Integrations (list and disconnect only) | Done |
+
+Phase 1 MCP tools: `get_surveys`, `get_survey`, `create_survey`, `update_survey`, `change_survey_status`, `delete_survey`. Skill: `treffas-surveys`. Do not generate questions with AI, share, assign, or return individual answers.
+
+Phase 2 MCP tools: `get_subscribers`, `get_subscriber`, `create_subscriber`, `update_subscriber`, `unsubscribe_subscriber`, `delete_subscriber`. Skill: `treffas-audience`. Free subscribers only for create. Do not import CSV or create paid subscribers.
+
+Phase 3 MCP tools: `get_invoices`, `get_invoice`, `get_invoice_clients`, `create_invoice`, `send_invoice`, `remind_invoice`, `change_invoice_status`, `duplicate_invoice`, `delete_invoice`. Skill: `treffas-invoices`. Invoice clients are not booking clients. Do not set taxes, discounts, notes, PDFs, or subscriptions. Reminders and send email the client.
+
+Phase 4 MCP tools: `get_events`, `get_event`, `create_event`, `update_event`, `delete_event`. Skill: `treffas-events`. Classic Treffas calendar events only. Not appointments, Google Calendar, or Outlook. Guest must be an existing Treffas client or `no_guest`. Video is Zoom or Google Meet when connected.
+
+Phase 5 MCP tools: `get_email_tags`, `get_email_tag`, `create_email_tag`, `update_email_tag`, `assign_email_tag`, `unassign_email_tag`, `delete_email_tag`. Skill: `treffas-email-tags`. Name and description are both required. Assign to a client or subscriber.
+
+Phase 6 MCP tools: `get_settings`, `update_setting`. Skill: `treffas-settings`. One field at a time. Password, 2FA setup, language, booking link, and account deletion stay on the settings page.
+
+Phase 7 MCP tools: `get_integrations`, `get_integration`, `disconnect_integration`. Skill: `treffas-integrations`. List and disconnect only. Connecting, API keys, and secrets stay on the integrations page.
